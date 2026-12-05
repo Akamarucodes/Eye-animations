@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="Eye Animations banner">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="75%"><stop offset="0" stop-color="#0b1e33"/><stop offset="1" stop-color="#05080c"/></radialGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#43d7ec" stop-opacity="0"/><stop offset="0.5" stop-color="#43d7ec"/><stop offset="1" stop-color="#43d7ec" stop-opacity="0"/></linearGradient>
+    <filter id="glow" x="-20%" y="-60%" width="140%" height="220%"><feGaussianBlur stdDeviation="9" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1280" height="320" fill="url(#bg)"/>
+  <g fill="none" stroke="#1a2733" stroke-width="1"><path d="M0 80H1280M0 240H1280"/><path d="M160 0V320M1120 0V320"/></g>
+  <text x="640" y="170" text-anchor="middle" textLength="900" lengthAdjust="spacingAndGlyphs" font-family="Michroma, Eurostile, 'Arial Black', Helvetica, Arial, sans-serif" font-size="82" fill="#43d7ec" filter="url(#glow)">EYE ANIMATIONS</text>
+  <rect x="340" y="204" width="600" height="2" fill="url(#line)"/>
+  <text x="640" y="256" text-anchor="middle" textLength="385" lengthAdjust="spacingAndGlyphs" font-family="'IBM Plex Mono', ui-monospace, Menlo, 'Courier New', monospace" font-size="20" fill="#9ab0bf">Eyes written entirely out of words.</text>
+  <g fill="#43d7ec" opacity="0.6"><circle cx="160" cy="80" r="3"/><circle cx="1120" cy="80" r="3"/><circle cx="160" cy="240" r="3"/><circle cx="1120" cy="240" r="3"/></g>
+</svg>
